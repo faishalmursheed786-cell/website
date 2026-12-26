@@ -137,17 +137,16 @@
         }
         .partner-card:hover {
             transform: translateY(-3px);
-            border-color: #1E293B;
             box-shadow: 0 10px 22px -6px rgba(15, 23, 42, 0.16);
         }
 
         .zoya-card-custom {
-            background: #F8FAFC !important;
-            border: 1px solid #CBD5E1 !important;
+            background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%) !important;
+            border: 1px solid #FECDD3 !important;
         }
         .zoya-card-custom:hover {
-            border-color: #0F172A !important;
-            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.16) !important;
+            border-color: #E11D48 !important;
+            box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.2) !important;
         }
 
         section { position: relative; z-index: 10; }
@@ -176,7 +175,7 @@
             width: 45px;
             height: 72px;
             border-radius: 45px 45px 0 0;
-            background: #0F172A;
+            background: #E11D48;
             left: 45px;
             transform: rotate(-45deg);
             transform-origin: 0 100%;
@@ -597,99 +596,132 @@
             </p>
         </div>
 
+        <!-- GROUP ENTITIES (WITH OFFICIAL / BRAND ACCENT COLORS) -->
         <div class="mb-12">
             <h3 class="text-slate-700 text-xs font-bold uppercase tracking-widest mb-5 font-mono text-center">Group Entities & Sister Concerns</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 fade-up">
-                <div onclick="openPartnerDetail('Dynamic World Computers')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-sm tracking-wider font-sans text-center">DYNAMIC WORLD</span>
+                <div onclick="openPartnerDetail('Dynamic World Computers')" class="partner-card flex-col items-center hover:border-[#0B5ED7]">
+                    <span class="text-[#0B5ED7] font-black text-sm tracking-wider font-sans text-center">DYNAMIC WORLD</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">Core ELV & ICT Hub</span>
                 </div>
-                <div onclick="openPartnerDetail('Dynamic World Security')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-xs tracking-wider font-sans text-center">DYNAMIC SECURITY</span>
+                <div onclick="openPartnerDetail('Dynamic World Security')" class="partner-card flex-col items-center hover:border-[#C8102E]">
+                    <span class="text-[#C8102E] font-black text-xs tracking-wider font-sans text-center">DYNAMIC SECURITY</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">SIRA Licensed Division</span>
                 </div>
-                <div onclick="openPartnerDetail('Neoterra')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-sm tracking-widest font-serif text-center">NEOTERRA</span>
+                <div onclick="openPartnerDetail('Neoterra')" class="partner-card flex-col items-center hover:border-[#047857]">
+                    <span class="text-[#047857] font-black text-sm tracking-widest font-serif text-center">NEOTERRA</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">Real Estate Developer</span>
                 </div>
-                <div onclick="openPartnerDetail('Shiva Computer')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-sm tracking-wider font-sans text-center">SHIVA COMPUTER</span>
+                <div onclick="openPartnerDetail('Shiva Computer')" class="partner-card flex-col items-center hover:border-[#4338CA]">
+                    <span class="text-[#4338CA] font-black text-sm tracking-wider font-sans text-center">SHIVA COMPUTER</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">Systems & Support</span>
                 </div>
-                <div onclick="openPartnerDetail('Shiva IT Distribution')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-sm tracking-wider font-sans text-center">SHIVA IT DIST.</span>
+                <div onclick="openPartnerDetail('Shiva IT Distribution')" class="partner-card flex-col items-center hover:border-[#0284C7]">
+                    <span class="text-[#0284C7] font-black text-sm tracking-wider font-sans text-center">SHIVA IT DIST.</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">Authorized Distributor</span>
                 </div>
-                <div onclick="openPartnerDetail('Om Computer')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-sm tracking-wider font-sans text-center">OM COMPUTER</span>
+                <div onclick="openPartnerDetail('Om Computer')" class="partner-card flex-col items-center hover:border-[#EA580C]">
+                    <span class="text-[#EA580C] font-black text-sm tracking-wider font-sans text-center">OM COMPUTER</span>
                     <span class="text-slate-500 text-[9px] font-bold uppercase tracking-wider mt-1">Retail & Hardware</span>
                 </div>
             </div>
         </div>
 
+        <!-- OEM PARTNERS (OFFICIAL INTERNET BRAND COLORS) -->
         <div class="mt-14">
             <h3 class="text-slate-700 text-xs font-bold uppercase tracking-widest mb-5 font-mono text-center">Technology Stack & OEM Partners</h3>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 fade-up">
-                <div onclick="openPartnerDetail('KNX')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-xl tracking-widest font-mono">KNX</span>
+                <!-- KNX (Official Blue & Green) -->
+                <div onclick="openPartnerDetail('KNX')" class="partner-card flex-col items-center hover:border-[#004A99]">
+                    <span class="font-black text-xl tracking-widest font-mono">
+                        <span class="text-[#004A99]">K</span><span class="text-[#78BE20]">N</span><span class="text-[#004A99]">X</span>
+                    </span>
                     <span class="text-slate-500 text-[8px] font-bold uppercase tracking-wider mt-0.5">Smart Standard</span>
                 </div>
-                <div onclick="openPartnerDetail('GVS')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-extrabold text-xl tracking-wider font-sans">GVS</span>
+
+                <!-- GVS (Official Deep Blue) -->
+                <div onclick="openPartnerDetail('GVS')" class="partner-card flex-col items-center hover:border-[#005BAC]">
+                    <span class="text-[#005BAC] font-extrabold text-xl tracking-wider font-sans">GVS</span>
                     <span class="text-slate-500 text-[8px] font-bold uppercase tracking-wider mt-0.5">Touch & Automation</span>
                 </div>
-                <div onclick="openPartnerDetail('BELDEN')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-lg tracking-widest font-sans">BELDEN</span>
+
+                <!-- BELDEN (Official Purple / Indigo) -->
+                <div onclick="openPartnerDetail('BELDEN')" class="partner-card flex-col items-center hover:border-[#4E2A84]">
+                    <span class="text-[#4E2A84] font-black text-lg tracking-widest font-sans">BELDEN</span>
                     <span class="text-slate-500 text-[8px] font-bold uppercase tracking-wider mt-0.5">Signal & Cabling</span>
                 </div>
-                <div onclick="openPartnerDetail('Fortinet')" class="partner-card">
-                    <span class="text-slate-900 font-extrabold text-base tracking-wider font-mono">FORTINET.</span>
+
+                <!-- Fortinet (Official Red) -->
+                <div onclick="openPartnerDetail('Fortinet')" class="partner-card hover:border-[#EE3124]">
+                    <span class="text-[#EE3124] font-extrabold text-base tracking-wider font-mono">FORTINET.</span>
                 </div>
-                <div onclick="openPartnerDetail('Cisco')" class="partner-card flex-col gap-1">
-                    <span class="text-slate-400 text-[9px] tracking-widest">.ıııllıl.ıııllıl.</span>
-                    <span class="text-slate-900 font-bold text-base font-mono">CISCO</span>
+
+                <!-- Cisco (Official Blue) -->
+                <div onclick="openPartnerDetail('Cisco')" class="partner-card flex-col gap-1 hover:border-[#049FD9]">
+                    <span class="text-[#049FD9] text-[9px] tracking-widest font-bold">.ıııllıl.ıııllıl.</span>
+                    <span class="text-[#049FD9] font-bold text-base font-mono">CISCO</span>
                 </div>
-                <div onclick="openPartnerDetail('Huawei')" class="partner-card flex items-center gap-2">
-                    <i class="fa-brands fa-huawei text-slate-900 text-xl"></i>
-                    <span class="text-slate-900 font-bold text-xs tracking-wide font-sans">HUAWEI</span>
+
+                <!-- Huawei (Official Red) -->
+                <div onclick="openPartnerDetail('Huawei')" class="partner-card flex items-center gap-2 hover:border-[#CF0A2C]">
+                    <i class="fa-brands fa-huawei text-[#CF0A2C] text-xl"></i>
+                    <span class="text-[#1F2937] font-bold text-xs tracking-wide font-sans">HUAWEI</span>
                 </div>
-                <div onclick="openPartnerDetail('Dell EMC')" class="partner-card">
-                    <span class="text-slate-900 font-black text-base tracking-tight font-sans">DELLEMC</span>
+
+                <!-- Dell EMC (Official Dell Blue) -->
+                <div onclick="openPartnerDetail('Dell EMC')" class="partner-card hover:border-[#007DB8]">
+                    <span class="text-[#007DB8] font-black text-base tracking-tight font-sans">DELL<span class="font-bold">EMC</span></span>
                 </div>
-                <div onclick="openPartnerDetail('Hikvision')" class="partner-card">
-                    <span class="text-slate-900 font-extrabold text-sm tracking-wide italic font-sans">HIKVISION</span>
+
+                <!-- Hikvision (Official Red) -->
+                <div onclick="openPartnerDetail('Hikvision')" class="partner-card hover:border-[#D71920]">
+                    <span class="text-[#D71920] font-extrabold text-sm tracking-wide italic font-sans">HIKVISION</span>
                 </div>
-                <div onclick="openPartnerDetail('Martin Audio')" class="partner-card flex-col items-center">
-                    <span class="text-slate-900 font-black text-lg font-serif">M</span>
-                    <span class="text-slate-500 text-[8px] font-bold tracking-widest uppercase">Martin Audio</span>
+
+                <!-- Martin Audio (Official Red & Black) -->
+                <div onclick="openPartnerDetail('Martin Audio')" class="partner-card flex-col items-center hover:border-[#E31837]">
+                    <span class="text-[#E31837] font-black text-lg font-serif">M</span>
+                    <span class="text-[#111827] text-[8px] font-bold tracking-widest uppercase">Martin Audio</span>
                 </div>
-                <div onclick="openPartnerDetail('Bose')" class="partner-card">
-                    <span class="text-slate-900 font-extrabold text-base tracking-widest italic font-serif">BOSE</span>
+
+                <!-- Bose (Official Bold Black) -->
+                <div onclick="openPartnerDetail('Bose')" class="partner-card hover:border-black">
+                    <span class="text-black font-extrabold text-base tracking-widest italic font-serif">BOSE</span>
                 </div>
-                <div onclick="openPartnerDetail('Control4')" class="partner-card">
-                    <span class="text-slate-900 font-bold text-sm">Control<span class="text-slate-600 font-extrabold text-base">4</span></span>
+
+                <!-- Control4 (Official Charcoal & Orange) -->
+                <div onclick="openPartnerDetail('Control4')" class="partner-card hover:border-[#F15A22]">
+                    <span class="text-[#1F2937] font-bold text-sm">Control<span class="text-[#F15A22] font-extrabold text-base">4</span></span>
                 </div>
-                <div onclick="openPartnerDetail('VMware')" class="partner-card">
-                    <span class="text-slate-900 font-bold text-sm font-sans">vm<span class="font-light text-slate-500">ware</span></span>
+
+                <!-- VMware (Official Slate & Blue) -->
+                <div onclick="openPartnerDetail('VMware')" class="partner-card hover:border-[#0091DA]">
+                    <span class="text-[#607078] font-bold text-sm font-sans">vm<span class="font-semibold text-[#0091DA]">ware</span></span>
                 </div>
-                <div onclick="openPartnerDetail('Poly / HP')" class="partner-card flex items-center gap-2">
-                    <span class="text-slate-700 font-bold text-xs">poly</span>
+
+                <!-- Poly / HP (Official HP Blue) -->
+                <div onclick="openPartnerDetail('Poly / HP')" class="partner-card flex items-center gap-2 hover:border-[#0096D6]">
+                    <span class="text-[#D94600] font-bold text-xs">poly</span>
                     <span class="text-slate-300">|</span>
-                    <span class="text-slate-900 font-bold text-xs">hp</span>
+                    <span class="text-[#0096D6] font-extrabold text-xs">hp</span>
                 </div>
-                <div onclick="openPartnerDetail('Fujitsu')" class="partner-card">
-                    <span class="text-slate-900 font-bold text-sm font-serif">FUJITSU</span>
+
+                <!-- Fujitsu (Official Red) -->
+                <div onclick="openPartnerDetail('Fujitsu')" class="partner-card hover:border-[#E60012]">
+                    <span class="text-[#E60012] font-bold text-sm font-serif">FUJITSU</span>
                 </div>
+
+                <!-- Zoya (Warm Rose Accent) -->
                 <div onclick="openPartnerDetail('ZOYA')" class="partner-card zoya-card-custom flex-col items-center justify-center cursor-pointer">
-                    <span class="text-slate-900 font-black text-xl tracking-widest font-serif">ZOYA</span>
-                    <span class="text-slate-600 text-[8px] font-bold uppercase tracking-widest mt-0.5">Heartfelt Integration</span>
+                    <span class="text-[#E11D48] font-black text-xl tracking-widest font-serif">ZOYA</span>
+                    <span class="text-[#BE123C] text-[8px] font-bold uppercase tracking-widest mt-0.5">Heartfelt Integration</span>
                 </div>
             </div>
         </div>
 
         <div class="mt-10 text-center fade-up">
             <span class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-slate-200 text-xs font-mono text-slate-700 shadow-sm">
-                <i class="fa-solid fa-circle-check text-slate-900"></i> All hardware, switches, storage, & firewalls provisioned with active manufacturer warranties & SLA.
+                <i class="fa-solid fa-circle-check text-emerald-600"></i> All hardware, switches, storage, & firewalls provisioned with active manufacturer warranties & SLA.
             </span>
         </div>
     </div>
@@ -851,8 +883,8 @@
             <div class="saas-card p-6 sm:p-8 fade-up">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-5 mb-5">
                     <div>
-                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-slate-50 text-slate-900 border border-slate-200 font-mono mb-2.5">
-                            <span class="w-2 h-2 rounded-full bg-slate-900 animate-pulse"></span> ACTIVE ROLE • DUBAI
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 font-mono mb-2.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> ACTIVE ROLE • DUBAI
                         </span>
                         <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Network, Automation, AV, ELV & Infrastructure Project Manager</h3>
                         <div class="text-slate-800 font-semibold mt-1.5 flex items-center gap-2 text-sm">
@@ -1039,31 +1071,31 @@
 
                 <div class="space-y-4 mt-8">
                     <a href="mailto:s.faishal@dynamicworld.ae" class="flex items-center gap-4 group">
-                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition shadow-sm"><i class="fa-solid fa-envelope text-sm"></i></div>
+                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-[#EA4335] group-hover:bg-[#EA4335] group-hover:text-white transition shadow-sm"><i class="fa-solid fa-envelope text-sm"></i></div>
                         <div>
                             <div class="text-[11px] text-slate-500 uppercase tracking-wider font-mono">Email</div>
                             <div class="text-slate-900 font-semibold text-sm">s.faishal@dynamicworld.ae</div>
                         </div>
                     </a>
                     <a href="https://wa.me/971503928611" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 group">
-                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition shadow-sm"><i class="fa-brands fa-whatsapp text-sm"></i></div>
+                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition shadow-sm"><i class="fa-brands fa-whatsapp text-sm"></i></div>
                         <div>
                             <div class="text-[11px] text-slate-500 uppercase tracking-wider font-mono">WhatsApp</div>
                             <div class="text-slate-900 font-semibold text-sm">Message on WhatsApp</div>
                         </div>
                     </a>
                     <a href="https://www.instagram.com/ffaishalll" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 group">
-                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition shadow-sm"><i class="fa-brands fa-instagram text-sm"></i></div>
+                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-[#E4405F] group-hover:bg-[#E4405F] group-hover:text-white transition shadow-sm"><i class="fa-brands fa-instagram text-sm"></i></div>
                         <div>
                             <div class="text-[11px] text-slate-500 uppercase tracking-wider font-mono">Instagram</div>
-                            <div class="text-slate-900 font-semibold text-sm group-hover:text-slate-700 transition">Instagram</div>
+                            <div class="text-slate-900 font-semibold text-sm group-hover:text-[#E4405F] transition">Instagram</div>
                         </div>
                     </a>
                     <a href="https://www.linkedin.com/in/shah-faishal-2000b6266" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 group">
-                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition shadow-sm"><i class="fa-brands fa-linkedin-in text-sm"></i></div>
+                        <div class="w-10 h-10 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-[#0A66C2] group-hover:bg-[#0A66C2] group-hover:text-white transition shadow-sm"><i class="fa-brands fa-linkedin-in text-sm"></i></div>
                         <div>
                             <div class="text-[11px] text-slate-500 uppercase tracking-wider font-mono">LinkedIn</div>
-                            <div class="text-slate-900 font-semibold text-sm group-hover:text-slate-700 transition">LinkedIn</div>
+                            <div class="text-slate-900 font-semibold text-sm group-hover:text-[#0A66C2] transition">LinkedIn</div>
                         </div>
                     </a>
                 </div>
@@ -1085,7 +1117,7 @@
                         <label class="text-xs text-slate-700 uppercase tracking-wider font-mono">Message</label>
                         <textarea id="message" rows="4" required placeholder="Tell me about your project..." class="mt-1.5 w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-900 transition text-sm"></textarea>
                     </div>
-                    <button type="submit" class="w-full py-3.5 rounded-lg bg-slate-900 text-white font-bold text-sm transition shadow-md hover:bg-black">
+                    <button type="submit" class="w-full py-3.5 rounded-lg bg-[#25D366] text-white font-bold text-sm transition shadow-md hover:bg-[#1ebe57]">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Send via WhatsApp
                     </button>
                 </form>
@@ -1116,12 +1148,12 @@
     </div>
 </footer>
 
-<!-- SIDEBAR -->
+<!-- SIDEBAR (OFFICIAL BRAND COLORS) -->
 <div class="fixed left-0 top-[62%] -translate-y-1/2 z-40 flex flex-col super-glass-sidebar rounded-r-xl shadow-lg border-y border-r overflow-hidden notranslate" translate="no">
-    <a href="https://www.instagram.com/ffaishalll" target="_blank" rel="noopener noreferrer" title="Instagram" class="w-10 h-10 flex items-center justify-center text-slate-800 hover:bg-slate-900 hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-instagram text-sm"></i></a>
-    <a href="https://www.linkedin.com/in/shah-faishal-2000b6266" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 flex items-center justify-center text-slate-800 hover:bg-slate-900 hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
-    <a href="https://wa.me/971503928611" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="w-10 h-10 flex items-center justify-center text-slate-800 hover:bg-slate-900 hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-whatsapp text-sm"></i></a>
-    <a href="mailto:s.faishal@dynamicworld.ae" title="Email" class="w-10 h-10 flex items-center justify-center text-slate-800 hover:bg-slate-900 hover:text-white transition duration-200"><i class="fa-solid fa-envelope text-xs"></i></a>
+    <a href="https://www.instagram.com/ffaishalll" target="_blank" rel="noopener noreferrer" title="Instagram" class="w-10 h-10 flex items-center justify-center text-[#E4405F] hover:bg-[#E4405F] hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-instagram text-sm"></i></a>
+    <a href="https://www.linkedin.com/in/shah-faishal-2000b6266" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 flex items-center justify-center text-[#0A66C2] hover:bg-[#0A66C2] hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+    <a href="https://wa.me/971503928611" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="w-10 h-10 flex items-center justify-center text-[#25D366] hover:bg-[#25D366] hover:text-white transition duration-200 border-b border-slate-200"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+    <a href="mailto:s.faishal@dynamicworld.ae" title="Email" class="w-10 h-10 flex items-center justify-center text-[#EA4335] hover:bg-[#EA4335] hover:text-white transition duration-200"><i class="fa-solid fa-envelope text-xs"></i></a>
 </div>
 
 <!-- MODALS -->
@@ -1194,14 +1226,14 @@
             <div class="modal-beating-heart"></div>
         </div>
 
-        <h3 class="text-2xl font-bold text-slate-900 tracking-wider font-serif">ZOYA</h3>
-        <p class="text-xs uppercase font-mono tracking-widest text-slate-600 font-bold mt-1 mb-4">Heartfelt Integration & Automation</p>
+        <h3 class="text-2xl font-bold text-[#E11D48] tracking-wider font-serif">ZOYA</h3>
+        <p class="text-xs uppercase font-mono tracking-widest text-rose-500 font-bold mt-1 mb-4">Heartfelt Integration & Automation</p>
 
         <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
             Dedicated to the most special part of life — bringing warmth, care, and seamless harmony into everyday engineering and personal ecosystems.
         </p>
 
-        <button onclick="closeZoyaModal()" class="w-full py-2.5 rounded-lg bg-slate-900 hover:bg-black text-white text-xs font-bold transition shadow-md">
+        <button onclick="closeZoyaModal()" class="w-full py-2.5 rounded-lg bg-[#E11D48] hover:bg-[#BE123C] text-white text-xs font-bold transition shadow-md">
             Close
         </button>
     </div>
@@ -1364,36 +1396,42 @@
         { category: "Engineering Design", title: "Smart Home-Automation Design", image: "autocad.jpg", desc: "From schematic design to full deployment: robust ICT for modern smart homes. Architecting secure, high-speed, and unified smart automation ecosystems." }
     ];
 
-    // PARTNER DATA MAP
+    // PARTNER DATA MAP (WITH BRAND COLOR FOR MODAL ICON)
     const partnerDataMap = {
-        "Dynamic World Computers": { tag: "Core ELV & ICT Integration Hub", desc: "Headquartered in Dubai, UAE, Dynamic World Computers LLC delivers end-to-end extra-low voltage (ELV), audiovisual (AV), smart automation, and enterprise networking engineering solutions for luxury and commercial projects.", icon: "fa-solid fa-building", url: "https://dynamicworld.ae" },
-        "Dynamic World Security": { tag: "Official SIRA Licensed Security Division", desc: "Our specialized security and surveillance wing holding official SIRA (Security Industry Regulatory Agency) licensing, delivering certified CCTV, biometrics, and access control solutions across Dubai.", icon: "fa-solid fa-shield-halved", url: "#" },
-        "Neoterra": { tag: "Boutique Real Estate Developer", desc: "A forward-thinking boutique real estate development company in Dubai crafting sustainable luxury residential communities and future-ready living spaces like Elmora and Eira Residence.", icon: "fa-solid fa-city", url: "https://neoterra.ae" },
-        "Shiva Computer": { tag: "Systems & Hardware Support Division", desc: "Specialized computer systems, hardware maintenance, and dependable technical support services catering to professional IT and business requirements.", icon: "fa-solid fa-computer", url: "https://shiva-computer.com/" },
-        "Shiva IT Distribution": { tag: "Authorized Broad-Line IT Distributor", desc: "A premier technology distributor connecting world-class brands across the METACIS region, supplying robust enterprise networking, surveillance, and IT infrastructure hardware to partners and resellers.", icon: "fa-solid fa-truck-fast", url: "#" },
-        "Om Computer": { tag: "Retail & Corporate Hardware Partner", desc: "Providing trusted technology products, computer accessories, and dependable corporate IT hardware solutions with a strong focus on reliability and customer trust.", icon: "fa-solid fa-shop", url: "#" },
-        "KNX": { tag: "Smart Home & Building Protocol", desc: "Global open standard for commercial and residential automation. Engineering complete KNX topology, ETS programming, bus line couplers, DALI lighting gateways, HVAC climate integration, and centralized building logic controllers.", icon: "fa-solid fa-house-signal", url: "https://www.knx.org" },
-        "GVS": { tag: "KNX Touchpanels & Smart Actuators", desc: "High-end KNX smart screens, room master controllers, IP video intercom interfaces, and multifunction keypads for luxury villas and modern hospitality estates.", icon: "fa-solid fa-tablet-screen-button", url: "https://www.video-intercom.com.cn" },
-        "BELDEN": { tag: "Mission-Critical Structured Cabling", desc: "Enterprise and industrial grade copper Cat6A/Cat7 cabling, precision audio/video low-capacitance signal wires, KNX certified bus cables, and optical fiber interconnects for zero-loss transmission.", icon: "fa-solid fa-network-wired", url: "https://www.belden.com" },
-        "Fortinet": { tag: "Next-Gen Cybersecurity", desc: "FortiGate HA next-gen firewalls, UTM inspection, SD-WAN multi-ISP failover, IPsec VPN tunnels, and gateway perimeter defense.", icon: "fa-solid fa-shield-halved", url: "https://www.fortinet.com" },
-        "Cisco": { tag: "Enterprise Core Routing & Switching", desc: "Catalyst distribution, spine-leaf switching topology, VLAN segmentation, and high-performance core data center networks.", icon: "fa-solid fa-network-wired", url: "https://www.cisco.com" },
-        "Huawei": { tag: "Carrier-Grade Switching & Wi-Fi", desc: "High-density enterprise wireless APs, fiber GPON distribution, and scalable core switches.", icon: "fa-brands fa-huawei", url: "https://www.huawei.com" },
-        "Dell EMC": { tag: "Storage & Hyperconverged Servers", desc: "PowerEdge server clusters, SAN/NAS high-throughput video archiving, and enterprise virtualization storage.", icon: "fa-solid fa-server", url: "https://www.dell.com" },
-        "Hikvision": { tag: "AI CCTV & Security Monitoring", desc: "Enterprise IP surveillance, ANPR license plate recognition, thermal imaging, and high-capacity NVR clusters.", icon: "fa-solid fa-video", url: "https://www.hikvision.com" },
-        "Martin Audio": { tag: "Pro-Audio & Architectural Acoustics", desc: "High-SPL loudspeakers, multi-zone commercial background sound, line arrays, and calibrated sound reinforcement.", icon: "fa-solid fa-volume-high", url: "https://martin-audio.com" },
-        "Bose": { tag: "Commercial & Luxury Sound Systems", desc: "Bose FreeSpace and EdgeMax architectural speakers, multi-room acoustic zones, and premium spatial sound.", icon: "fa-solid fa-headphones", url: "https://www.bose.com" },
-        "Control4": { tag: "Integrated Smart Villa Systems", desc: "Whole-home AV matrix routing, lighting, motorized shades, and unified mobile control.", icon: "fa-solid fa-sliders", url: "https://www.control4.com" },
-        "VMware": { tag: "Virtualization & Cloud Compute", desc: "vSphere ESXi clustering, vCenter datacenter orchestration, and virtual network appliances.", icon: "fa-solid fa-cubes", url: "https://www.vmware.com" },
-        "Poly / HP": { tag: "Enterprise Audio/Video Collaboration", desc: "Studio video bars, acoustic fence microphone arrays, and SIP conferencing phones.", icon: "fa-solid fa-phone", url: "https://www.hp.com" },
-        "Fujitsu": { tag: "Mission-Critical Enterprise Compute", desc: "PRIMERGY server engineering, storage arrays, and high-reliability data center nodes.", icon: "fa-solid fa-server", url: "https://www.fujitsu.com" }
+        "Dynamic World Computers": { tag: "Core ELV & ICT Integration Hub", desc: "Headquartered in Dubai, UAE, Dynamic World Computers LLC delivers end-to-end extra-low voltage (ELV), audiovisual (AV), smart automation, and enterprise networking engineering solutions for luxury and commercial projects.", icon: "fa-solid fa-building", color: "#0B5ED7", url: "https://dynamicworld.ae" },
+        "Dynamic World Security": { tag: "Official SIRA Licensed Security Division", desc: "Our specialized security and surveillance wing holding official SIRA (Security Industry Regulatory Agency) licensing, delivering certified CCTV, biometrics, and access control solutions across Dubai.", icon: "fa-solid fa-shield-halved", color: "#C8102E", url: "#" },
+        "Neoterra": { tag: "Boutique Real Estate Developer", desc: "A forward-thinking boutique real estate development company in Dubai crafting sustainable luxury residential communities and future-ready living spaces like Elmora and Eira Residence.", icon: "fa-solid fa-city", color: "#047857", url: "https://neoterra.ae" },
+        "Shiva Computer": { tag: "Systems & Hardware Support Division", desc: "Specialized computer systems, hardware maintenance, and dependable technical support services catering to professional IT and business requirements.", icon: "fa-solid fa-computer", color: "#4338CA", url: "https://shiva-computer.com/" },
+        "Shiva IT Distribution": { tag: "Authorized Broad-Line IT Distributor", desc: "A premier technology distributor connecting world-class brands across the METACIS region, supplying robust enterprise networking, surveillance, and IT infrastructure hardware to partners and resellers.", icon: "fa-solid fa-truck-fast", color: "#0284C7", url: "#" },
+        "Om Computer": { tag: "Retail & Corporate Hardware Partner", desc: "Providing trusted technology products, computer accessories, and dependable corporate IT hardware solutions with a strong focus on reliability and customer trust.", icon: "fa-solid fa-shop", color: "#EA580C", url: "#" },
+        "KNX": { tag: "Smart Home & Building Protocol", desc: "Global open standard for commercial and residential automation. Engineering complete KNX topology, ETS programming, bus line couplers, DALI lighting gateways, HVAC climate integration, and centralized building logic controllers.", icon: "fa-solid fa-house-signal", color: "#004A99", url: "https://www.knx.org" },
+        "GVS": { tag: "KNX Touchpanels & Smart Actuators", desc: "High-end KNX smart screens, room master controllers, IP video intercom interfaces, and multifunction keypads for luxury villas and modern hospitality estates.", icon: "fa-solid fa-tablet-screen-button", color: "#005BAC", url: "https://www.video-intercom.com.cn" },
+        "BELDEN": { tag: "Mission-Critical Structured Cabling", desc: "Enterprise and industrial grade copper Cat6A/Cat7 cabling, precision audio/video low-capacitance signal wires, KNX certified bus cables, and optical fiber interconnects for zero-loss transmission.", icon: "fa-solid fa-network-wired", color: "#4E2A84", url: "https://www.belden.com" },
+        "Fortinet": { tag: "Next-Gen Cybersecurity", desc: "FortiGate HA next-gen firewalls, UTM inspection, SD-WAN multi-ISP failover, IPsec VPN tunnels, and gateway perimeter defense.", icon: "fa-solid fa-shield-halved", color: "#EE3124", url: "https://www.fortinet.com" },
+        "Cisco": { tag: "Enterprise Core Routing & Switching", desc: "Catalyst distribution, spine-leaf switching topology, VLAN segmentation, and high-performance core data center networks.", icon: "fa-solid fa-network-wired", color: "#049FD9", url: "https://www.cisco.com" },
+        "Huawei": { tag: "Carrier-Grade Switching & Wi-Fi", desc: "High-density enterprise wireless APs, fiber GPON distribution, and scalable core switches.", icon: "fa-brands fa-huawei", color: "#CF0A2C", url: "https://www.huawei.com" },
+        "Dell EMC": { tag: "Storage & Hyperconverged Servers", desc: "PowerEdge server clusters, SAN/NAS high-throughput video archiving, and enterprise virtualization storage.", icon: "fa-solid fa-server", color: "#007DB8", url: "https://www.dell.com" },
+        "Hikvision": { tag: "AI CCTV & Security Monitoring", desc: "Enterprise IP surveillance, ANPR license plate recognition, thermal imaging, and high-capacity NVR clusters.", icon: "fa-solid fa-video", color: "#D71920", url: "https://www.hikvision.com" },
+        "Martin Audio": { tag: "Pro-Audio & Architectural Acoustics", desc: "High-SPL loudspeakers, multi-zone commercial background sound, line arrays, and calibrated sound reinforcement.", icon: "fa-solid fa-volume-high", color: "#E31837", url: "https://martin-audio.com" },
+        "Bose": { tag: "Commercial & Luxury Sound Systems", desc: "Bose FreeSpace and EdgeMax architectural speakers, multi-room acoustic zones, and premium spatial sound.", icon: "fa-solid fa-headphones", color: "#111827", url: "https://www.bose.com" },
+        "Control4": { tag: "Integrated Smart Villa Systems", desc: "Whole-home AV matrix routing, lighting, motorized shades, and unified mobile control.", icon: "fa-solid fa-sliders", color: "#F15A22", url: "https://www.control4.com" },
+        "VMware": { tag: "Virtualization & Cloud Compute", desc: "vSphere ESXi clustering, vCenter datacenter orchestration, and virtual network appliances.", icon: "fa-solid fa-cubes", color: "#0091DA", url: "https://www.vmware.com" },
+        "Poly / HP": { tag: "Enterprise Audio/Video Collaboration", desc: "Studio video bars, acoustic fence microphone arrays, and SIP conferencing phones.", icon: "fa-solid fa-phone", color: "#0096D6", url: "https://www.hp.com" },
+        "Fujitsu": { tag: "Mission-Critical Enterprise Compute", desc: "PRIMERGY server engineering, storage arrays, and high-reliability data center nodes.", icon: "fa-solid fa-server", color: "#E60012", url: "https://www.fujitsu.com" }
     };
 
     function openPartnerDetail(name) {
-        const data = partnerDataMap[name] || { tag: "Enterprise Ecosystem", desc: "Strategic group company and technology entity.", icon: "fa-solid fa-building", url: "#" };
+        if (name === 'ZOYA') {
+            openZoyaModal();
+            return;
+        }
+        const data = partnerDataMap[name] || { tag: "Enterprise Ecosystem", desc: "Strategic group company and technology entity.", icon: "fa-solid fa-building", color: "#0F172A", url: "#" };
         document.getElementById('partnerModalTitle').textContent = name;
         document.getElementById('partnerModalTag').textContent = data.tag;
         document.getElementById('partnerModalDesc').textContent = data.desc;
-        document.getElementById('partnerModalIcon').innerHTML = `<i class="${data.icon}"></i>`;
+        const iconContainer = document.getElementById('partnerModalIcon');
+        iconContainer.innerHTML = `<i class="${data.icon}"></i>`;
+        iconContainer.style.color = data.color || "#0F172A";
 
         const linkBtn = document.getElementById('partnerModalLink');
         if (data.url && data.url !== "#") {
