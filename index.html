@@ -38,8 +38,8 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        serif: ['Playfair Display', 'Cormorant Garamond', 'serif'],
+                        sans: ['Inter', 'Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Sora', 'Inter', 'sans-serif'],
                         mono: ['Share Tech Mono', 'monospace'],
                         luxury: ['Cormorant Garamond', 'Playfair Display', 'serif'],
                         cool: ['Orbitron', 'sans-serif'],
@@ -63,7 +63,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Orbitron:wght@600;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700;1,800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Orbitron:wght@600;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700;1,800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 
     <!-- GSAP CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -194,6 +194,207 @@
             .fade-up { transition: none; }
             html { scroll-behavior: auto; }
         }
+
+        /* ===== 2027 PREMIUM REDESIGN (visual only) ===== */
+        :root{
+          --navy:#071426; --navy2:#0B1F3A; --navy3:#12294D;
+          --gold:#C9A24B; --gold2:#E5C877; --ink:#0E1B2E; --muted:#52637A;
+          --line:#E3E9F2; --soft:#F5F7FB;
+        }
+        body{
+          font-family:'Inter','Plus Jakarta Sans',sans-serif !important;
+          color:var(--ink) !important;
+          background:linear-gradient(180deg,#F7F9FC 0%,#EEF2F8 100%) !important;
+          letter-spacing:-0.01em;
+        }
+        h1,h2,h3,.font-serif{font-family:'Sora','Inter',sans-serif !important; letter-spacing:-0.02em;}
+        h2{position:relative;}
+        ::selection{background:var(--gold); color:var(--navy);}
+        ::-webkit-scrollbar{width:10px} ::-webkit-scrollbar-track{background:#E8EDF5}
+        ::-webkit-scrollbar-thumb{background:linear-gradient(var(--navy3),var(--gold)); border-radius:8px}
+
+        /* Header: dark navy glass */
+        header{
+          background:rgba(7,20,38,.92) !important;
+          backdrop-filter:blur(16px) saturate(140%) !important;
+          border-bottom:1px solid rgba(201,162,75,.35) !important;
+          box-shadow:0 10px 34px rgba(7,20,38,.28);
+        }
+        header .text-slate-900, header nav a, header #menuBtn{color:#F4F7FC !important;}
+        header .text-slate-600{color:var(--gold2) !important;}
+        header nav a{position:relative; padding:6px 2px; font-weight:500;}
+        header nav a::after{content:""; position:absolute; left:0; bottom:0; height:2px; width:0;
+          background:linear-gradient(90deg,var(--gold),var(--gold2)); transition:width .25s ease;}
+        header nav a:hover{color:var(--gold2) !important;} header nav a:hover::after{width:100%;}
+        header a[href="#contact"].bg-slate-900, header .bg-slate-900{
+          background:linear-gradient(135deg,var(--gold),#A9822F) !important; color:#071426 !important;
+          border-radius:999px !important; padding:.6rem 1.15rem !important;
+          box-shadow:0 8px 22px rgba(201,162,75,.35);}
+        #mobileMenu{background:rgba(7,20,38,.97) !important; border-color:rgba(201,162,75,.3) !important;}
+        #mobileMenu a{color:#EAF0FA !important;}
+
+        /* Hero: premium dark navy with gold glow + grid */
+        #home{
+          background:
+            radial-gradient(900px 480px at 85% 8%, rgba(201,162,75,.22), transparent 60%),
+            radial-gradient(760px 520px at 8% 92%, rgba(38,84,160,.35), transparent 62%),
+            linear-gradient(150deg,#050F1F 0%,var(--navy) 42%,var(--navy2) 78%,#0D2547 100%) !important;
+          overflow:hidden;
+        }
+        #home::before{content:""; position:absolute; inset:0; pointer-events:none;
+          background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                           linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+          background-size:54px 54px;
+          -webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 40%,#000 30%,transparent 78%);
+                  mask-image:radial-gradient(ellipse 90% 80% at 50% 40%,#000 30%,transparent 78%);}
+        #home::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1px;
+          background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+        #home h1{color:#FFFFFF !important; font-weight:800; line-height:1.08;}
+        #home h1 .italic{color:var(--gold2) !important; font-style:normal;}
+        #home .gradient-text{background:linear-gradient(92deg,#F2D98C,var(--gold) 55%,#FFF3D6);
+          -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+        #home p{color:#C3D2E8 !important; font-size:1.075rem;}
+        #home p strong{color:#FFFFFF !important;}
+        #home p a{color:var(--gold2) !important; text-decoration-color:rgba(201,162,75,.6) !important;}
+        #home a[href="#services"]{
+          background:linear-gradient(135deg,var(--gold2),var(--gold) 60%,#A9822F) !important;
+          color:#071426 !important; border-radius:999px !important; padding:.95rem 1.7rem !important;
+          box-shadow:0 14px 34px rgba(201,162,75,.38); border:1px solid rgba(255,255,255,.25);}
+        #home a[href="#services"]:hover{transform:translateY(-2px); box-shadow:0 20px 42px rgba(201,162,75,.48);}
+        #home a[href="#contact"]{
+          background:rgba(255,255,255,.06) !important; color:#FFFFFF !important;
+          border:1px solid rgba(255,255,255,.35) !important; border-radius:999px !important;
+          padding:.95rem 1.7rem !important; backdrop-filter:blur(8px);}
+        #home a[href="#contact"]:hover{border-color:var(--gold) !important; color:var(--gold2) !important; transform:translateY(-2px);}
+        #home a{transition:all .25s ease;}
+        #home .saas-card{
+          background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04)) !important;
+          border:1px solid rgba(201,162,75,.45) !important; border-radius:24px !important;
+          box-shadow:0 34px 80px rgba(0,0,0,.5), 0 0 0 6px rgba(255,255,255,.03) !important;
+          padding:10px !important;}
+        #home .saas-card img{border-radius:16px;}
+
+        /* Sections */
+        section{scroll-margin-top:84px;}
+        #video-showcase,#ecosystem,#skills{background:linear-gradient(180deg,#F2F5FA,#EAF0F7) !important;}
+        #services,#about,#experience,#contact{background:#FFFFFF !important;}
+        section .font-mono.uppercase, section .tracking-widest{
+          color:#9A7A2E !important; letter-spacing:.22em !important;}
+        h2.text-slate-900{color:var(--navy) !important; font-weight:800;}
+        h2::after{content:""; display:block; width:64px; height:4px; margin-top:14px; border-radius:99px;
+          background:linear-gradient(90deg,var(--gold),var(--gold2));}
+        .text-center h2::after{margin-left:auto; margin-right:auto;}
+        .text-slate-600{color:var(--muted) !important;}
+
+        /* Cards */
+        .saas-card{
+          border-radius:20px !important; border:1px solid var(--line) !important;
+          box-shadow:0 10px 30px rgba(11,31,58,.07) !important;
+          transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease !important;}
+        .saas-card:hover{
+          transform:translateY(-5px) !important; border-color:rgba(201,162,75,.65) !important;
+          box-shadow:0 24px 48px rgba(11,31,58,.14), 0 4px 0 0 var(--gold) inset !important;}
+        .saas-card img{border-radius:14px !important;}
+        .partner-card{border-radius:16px !important; border:1px solid var(--line) !important;
+          box-shadow:0 6px 18px rgba(11,31,58,.05) !important;}
+        .partner-card:hover{border-color:rgba(201,162,75,.7) !important;
+          box-shadow:0 16px 32px rgba(11,31,58,.13) !important;}
+        .skill-badge{border-radius:999px !important; padding:9px 16px !important;
+          background:#F7F9FC !important; border:1px solid #D8E1EE !important; font-weight:600 !important;}
+        .skill-badge:hover{background:var(--navy) !important; color:var(--gold2) !important;
+          border-color:var(--navy) !important;}
+
+        /* Buttons outside hero */
+        .bg-slate-900{background:linear-gradient(135deg,var(--navy2),var(--navy)) !important;}
+        button.bg-slate-900, a.bg-slate-900{border-radius:999px !important;
+          box-shadow:0 10px 26px rgba(11,31,58,.28);}
+        button{transition:all .25s ease;}
+        button:hover{transform:translateY(-1px);}
+
+        /* Forms */
+        input,textarea{
+          border-radius:12px !important; border:1.5px solid #D8E1EE !important;
+          background:#F9FBFD !important; padding:.8rem 1rem !important; transition:all .2s ease;}
+        input:focus,textarea:focus{outline:none !important; border-color:var(--gold) !important;
+          background:#fff !important; box-shadow:0 0 0 4px rgba(201,162,75,.18) !important;}
+
+        /* Footer dark navy */
+        footer{background:var(--navy) !important; border-top:1px solid rgba(201,162,75,.4) !important;}
+        footer, footer .text-slate-600, footer .text-slate-700, footer a{color:#B9C9E0 !important;}
+        footer .text-slate-900{color:#FFFFFF !important;}
+        footer a:hover{color:var(--gold2) !important;}
+
+        /* Social rail + modals polish */
+        .social-rail a{box-shadow:0 10px 24px rgba(11,31,58,.22) !important;}
+        #detailModal > div, #partnerModal > div, #videoModal > div{border-radius:22px !important;}
+
+        @media (max-width:767px){
+          #home{padding-top:7.5rem !important;}
+          h2::after{width:48px;}
+        }
+
+        /* ===== Colored place & icon system (visual only) ===== */
+        .loc-card{position:relative; overflow:hidden; isolation:isolate;}
+        .loc-card::before{content:""; position:absolute; inset:0 0 auto 0; height:5px; z-index:1;
+          background:linear-gradient(90deg,var(--loc1),var(--loc2));}
+        .loc-card::after{content:""; position:absolute; width:150px; height:150px; border-radius:50%;
+          right:-70px; top:-80px; z-index:-1; opacity:.13;
+          background:radial-gradient(circle,var(--loc2),transparent 68%);}
+        .loc-card:hover{border-color:var(--loc2) !important;
+          box-shadow:0 24px 48px rgba(11,31,58,.14), 0 4px 0 0 var(--loc2) inset !important;}
+        .loc-icon{width:54px; height:54px; border-radius:16px; display:grid; place-items:center;
+          color:#fff; margin-bottom:15px; font-size:22px;
+          background:linear-gradient(140deg,var(--loc1),var(--loc2));
+          box-shadow:0 12px 26px -8px var(--loc2), inset 0 1px 0 rgba(255,255,255,.45);
+          transition:transform .28s ease;}
+        .loc-card:hover .loc-icon{transform:translateY(-3px) scale(1.04) rotate(-2deg);}
+        .loc-icon svg{width:32px; height:32px; display:block;}
+        .loc-card h3{color:var(--navy) !important;}
+        .loc-map{color:var(--loc-dark) !important;}
+        .loc-map i{color:var(--loc2);}
+        .loc-map:hover{color:var(--loc1) !important; text-decoration:underline; text-underline-offset:3px;}
+        .loc-emirates{--loc1:#14532D;--loc2:#65A30D;--loc-dark:#166534;}
+        .loc-dubaihills{--loc1:#0F766E;--loc2:#38BDF8;--loc-dark:#0F766E;}
+        .loc-jumeirahbay{--loc1:#0369A1;--loc2:#06B6D4;--loc-dark:#0369A1;}
+        .loc-downtown{--loc1:#92400E;--loc2:#E5C877;--loc-dark:#92400E;}
+        .loc-marina{--loc1:#155E75;--loc2:#22D3EE;--loc-dark:#155E75;}
+        .loc-palm{--loc1:#047857;--loc2:#F59E0B;--loc-dark:#047857;}
+        .loc-pearl{--loc1:#7C3AED;--loc2:#EC4899;--loc-dark:#7C3AED;}
+        .loc-yas{--loc1:#C2410C;--loc2:#FACC15;--loc-dark:#C2410C;}
+        .loc-abudhabi{--loc1:#1D4ED8;--loc2:#C9A24B;--loc-dark:#1D4ED8;}
+        .loc-sharjah{--loc1:#0E7490;--loc2:#2DD4BF;--loc-dark:#0E7490;}
+        .loc-ajman{--loc1:#EA580C;--loc2:#FBBF24;--loc-dark:#C2410C;}
+        .loc-rak{--loc1:#57534E;--loc2:#D97706;--loc-dark:#92400E;}
+        .loc-expo{--loc1:#15803D;--loc2:#0EA5E9;--loc-dark:#15803D;}
+
+        /* Service specialization icons */
+        .svc-icon{color:#fff !important; border-radius:13px !important;
+          box-shadow:0 10px 22px -8px rgba(11,31,58,.55), inset 0 1px 0 rgba(255,255,255,.4);}
+        .svc-0{background:linear-gradient(140deg,#1D4ED8,#06B6D4) !important;}
+        .svc-1{background:linear-gradient(140deg,#047857,#84CC16) !important;}
+        .svc-2{background:linear-gradient(140deg,#7C3AED,#DB2777) !important;}
+        .svc-3{background:linear-gradient(140deg,#9333EA,#F97316) !important;}
+        .svc-4{background:linear-gradient(140deg,#0B1F3A,#0284C7) !important;}
+        .svc-5{background:linear-gradient(140deg,#C2410C,#E5C877) !important;}
+        .group:hover .svc-icon{transform:translateY(-2px) scale(1.05);}
+
+        /* About stat + experience mini icons */
+        .stat-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;
+          font-size:19px;margin-bottom:10px;box-shadow:0 10px 22px -8px rgba(11,31,58,.5);}
+        .stat-home{background:linear-gradient(140deg,#047857,#65A30D);}
+        .stat-net{background:linear-gradient(140deg,#1D4ED8,#06B6D4);}
+        #experience .grid > div:nth-child(1) .w-8{background:linear-gradient(140deg,#B91C1C,#F97316) !important;color:#fff !important;}
+        #experience .grid > div:nth-child(2) .w-8{background:linear-gradient(140deg,#1D4ED8,#06B6D4) !important;color:#fff !important;}
+        #experience .grid > div:nth-child(3) .w-8{background:linear-gradient(140deg,#0B1F3A,#64748B) !important;color:#fff !important;}
+        #experience .grid > div:nth-child(4) .w-8{background:linear-gradient(140deg,#9333EA,#EC4899) !important;color:#fff !important;}
+        #experience .grid > div:nth-child(5) .w-8{background:linear-gradient(140deg,#047857,#84CC16) !important;color:#fff !important;}
+        #experience .grid > div:nth-child(6) .w-8{background:linear-gradient(140deg,#0369A1,#F59E0B) !important;color:#fff !important;}
+
+        /* Small accent icons elsewhere */
+        .fa-film{color:#B45309 !important;}
+        .fa-quote-left{color:#C9A24B !important;}
+        #toggleIcon{color:#B45309 !important;}
+        .partner-card{background:linear-gradient(160deg,#FFFFFF,#F7F9FC) !important;}
     </style>
 </head>
 
@@ -379,7 +580,7 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
             <div onclick="openServiceDetail(0)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="svc-icon svc-0 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-shield-halved"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">Networking</h3>
@@ -388,7 +589,7 @@
 
             <div onclick="openServiceDetail(1)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-house-chimney"></i></div>
+                    <div class="svc-icon svc-1 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-house-chimney"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">Smart Estate & Home Automation</h3>
@@ -397,7 +598,7 @@
 
             <div onclick="openServiceDetail(2)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-video"></i></div>
+                    <div class="svc-icon svc-2 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-video"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">Enterprise VMS & IP Surveillance</h3>
@@ -406,7 +607,7 @@
 
             <div onclick="openServiceDetail(3)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-volume-high"></i></div>
+                    <div class="svc-icon svc-3 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-volume-high"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">Audio-Visual Systems</h3>
@@ -415,7 +616,7 @@
 
             <div onclick="openServiceDetail(4)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="svc-icon svc-4 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-network-wired"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">Core Data Infrastructure & Fiber</h3>
@@ -424,7 +625,7 @@
 
             <div onclick="openServiceDetail(5)" class="cursor-pointer saas-card p-6 fade-up group">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center text-base group-hover:bg-slate-900 group-hover:text-white transition"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <div class="svc-icon svc-5 w-10 h-10 flex items-center justify-center text-base transition"><i class="fa-solid fa-pen-ruler"></i></div>
                     <span class="text-xs text-slate-700 font-mono flex items-center gap-1 group-hover:text-slate-950">View Project <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 group-hover:text-slate-700 transition">AutoCAD & Systems Design</h3>
@@ -440,46 +641,46 @@
 
         <!-- 4 FEATURED LOCATIONS -->
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="saas-card p-5 fade-up flex flex-col justify-between">
+            <div class="saas-card loc-card loc-emirates p-5 fade-up flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-building"></i></div>
+                    <div class="loc-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="37" cy="10" r="5" fill="#FDE68A"/><path d="M6 27 24 12l18 15" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 25v13h22V25" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M21 38V29h6v9" fill="#fff"/><path d="M4 42c7-4 13-4 20 0s13 4 20 0" stroke="#D9F99D" stroke-width="3.5" stroke-linecap="round"/></svg></div>
                     <h3 class="text-slate-900 font-bold text-base">Emirates Hills</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Home automation, IT rack architecture, Xilica DSP, and multi-zone Martin Audio pro integration.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Emirates+Hills+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Emirates+Hills+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 fade-up flex flex-col justify-between">
+            <div class="saas-card loc-card loc-dubaihills p-5 fade-up flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-city"></i></div>
+                    <div class="loc-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 40V20h10v20M20 40V10h11v30M33 40V24h8v16" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M23 16h5M23 22h5M23 28h5M11 26h4M11 32h4" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round"/><path d="M3 43c8-5 15-5 22-1 7 3 13 3 20-1" stroke="#A7F3D0" stroke-width="3.5" stroke-linecap="round"/></svg></div>
                     <h3 class="text-slate-900 font-bold text-base">Dubai Hills</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">FortiGate security gateways, high-speed Wi-Fi 6, Onkyo 4K cinema AVR, and smart estate controls.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Dubai+Hills+Estate+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Dubai+Hills+Estate+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 fade-up flex flex-col justify-between">
+            <div class="saas-card loc-card loc-jumeirahbay p-5 fade-up flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-water"></i></div>
+                    <div class="loc-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="36" cy="10" r="5" fill="#FDE68A"/><path d="M17 30V15h11v15M21 20h3M21 25h3" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 31c5-3 23-3 28 0-3 3-8 5-14 5S13 34 10 31Z" fill="#fff"/><path d="M4 42c5-4 10-4 15 0s10 4 15 0 7-3 10-1" stroke="#A5F3FC" stroke-width="3.5" stroke-linecap="round"/></svg></div>
                     <h3 class="text-slate-900 font-bold text-base">Jumeirah Bay Island</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">High-end residential automation, VMS CCTV, and LEA Professional DSP amplifier matrix deployment.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Jumeirah+Bay+Island+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Jumeirah+Bay+Island+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 fade-up flex flex-col justify-between">
+            <div class="saas-card loc-card loc-downtown p-5 fade-up flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-city"></i></div>
+                    <div class="loc-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 3l3 12 2 27H19l2-27 3-12Z" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M24 14v28M7 42V27h8v15M33 42V24h8v18" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 32h2M36 30h2M36 36h2" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/><path d="M4 44h40" stroke="#FDE68A" stroke-width="3.5" stroke-linecap="round"/></svg></div>
                     <h3 class="text-slate-900 font-bold text-base">Downtown Dubai</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Corporate network infrastructure, high-density IT rack hosting, fiber backbone, and security operations.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Downtown+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Downtown+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
@@ -487,101 +688,101 @@
 
         <!-- REMAINING 9 LOCATIONS -->
         <div id="extraLocations" class="hidden grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-4 transition-all duration-500">
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-marina p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-water"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-anchor"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Dubai Marina</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">High-rise residential network architecture, structured cabling, VMS surveillance, and smart home audio setups.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Dubai+Marina+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Dubai+Marina+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-palm p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-tree"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-tree"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Palm Jumeirah</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Luxury beachfront villa automation, robust Wi-Fi 6 coverage, Martin Audio soundscapes, and FortiGate security.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Palm+Jumeirah+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Palm+Jumeirah+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-pearl p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-gem"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-gem"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Pearl Jumeirah</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Exclusive coastal estate ICT infrastructure, centralized KNX automation, and multi-zone audio integration.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Pearl+Jumeirah+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Pearl+Jumeirah+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-yas p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-umbrella-beach"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Yas Island</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Yas Acres & Water's Edge — advanced smart villa automation, high-density Wi-Fi 6, and architectural sound systems.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Yas+Island+Abu+Dhabi" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Yas+Island+Abu+Dhabi" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-abudhabi p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-landmark"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-landmark"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Abu Dhabi</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Al Reem Island & Saadiyat Island — luxury smart automation, FortiGate security firewalls, and pro-AV integration.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Abu+Dhabi" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Abu+Dhabi" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-sharjah p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-bridge"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-bridge"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Sharjah</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Al Majaz & Muwaileh — high-speed enterprise networking, structured cabling, and commercial ELV & VMS installations.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Sharjah" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Sharjah" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-ajman p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-sun"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-sun"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Ajman</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Al Jurf & Ajman Corniche — premium residential automation, network cabinet architecture, and multi-zone audio setups.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Ajman" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Ajman" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-rak p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-mountain"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-mountain"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Ras Al Khaimah</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Al Hamra Village & Mina Al Arab — resort and luxury villa network infrastructure, AV routing, and security automation.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Ras+Al+Khaimah" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Ras+Al+Khaimah" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
 
-            <div class="saas-card p-5 flex flex-col justify-between">
+            <div class="saas-card loc-card loc-expo p-5 flex flex-col justify-between">
                 <div>
-                    <div class="text-slate-900 text-xl mb-3"><i class="fa-solid fa-globe"></i></div>
+                    <div class="loc-icon"><i class="fa-solid fa-globe"></i></div>
                     <h3 class="text-slate-900 font-bold text-base">Expo City Dubai</h3>
                     <p class="text-slate-600 text-xs mt-1.5 leading-relaxed">Sustainable smart district infrastructure, high-density fiber backbones, and smart building integration systems.</p>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Expo+City+Dubai" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-800 hover:text-black">
+                <a href="https://www.google.com/maps/search/?api=1&query=Expo+City+Dubai" target="_blank" rel="noopener noreferrer" class="loc-map mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold">
                     <i class="fa-solid fa-map-pin"></i> View on Map
                 </a>
             </div>
@@ -802,12 +1003,12 @@
 
                 <div class="grid sm:grid-cols-2 gap-4">
                     <div class="saas-card p-4">
-                        <div class="text-slate-900 text-xl mb-2"><i class="fa-solid fa-house-signal"></i></div>
+                        <div class="stat-icon stat-home"><i class="fa-solid fa-house-signal"></i></div>
                         <h4 class="text-slate-900 font-bold text-sm">10+ Smart Homes</h4>
                         <p class="text-slate-600 text-xs mt-1">Luxury automation across Emirates Hills & Jumeirah Bay.</p>
                     </div>
                     <div class="saas-card p-4">
-                        <div class="text-slate-900 text-xl mb-2"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="stat-icon stat-net"><i class="fa-solid fa-network-wired"></i></div>
                         <h4 class="text-slate-900 font-bold text-sm">50+ Networks</h4>
                         <p class="text-slate-600 text-xs mt-1">Enterprise-grade firewalls, switching & infrastructure.</p>
                     </div>
